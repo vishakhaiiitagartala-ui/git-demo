@@ -1,3 +1,4 @@
 this is song file 
 this is my first time using git
- 
+enjoying but little confusing
+but we ll learn with practice
